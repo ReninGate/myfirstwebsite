@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Demo Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Demo Page</h1>
+  </header>
+  <main>
+    <section>
+      <p>This is a simple HTML + CSS project created to practice commits on GitHub.</p>
+      <a class="btn" href="https://github.com/" target="_blank">Visit GitHub</a>
+    </section>
+  </main>
+  <footer>
+    <small>© <span id="year"></span> Demo Project</small>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
